@@ -109,18 +109,20 @@ def main() -> None:
         path.write_text(render(fmt_count(count), VARIANTS[variant]))
         print(f"{path.relative_to(ROOT)}: {count}")
 
-    # Live OSS total: sum of unique repos referenced on this page. Only
-    # updated when every fetch succeeded, so a flaky API call can't
-    # publish an undercount.
-    counts = [v for v in stars.values() if v is not None]
-    if len(counts) == len(stars):
+    # Headline total is the labeled 0xNyk + Builderz claim. Other orgs
+    # keep their own badges and stay out of this sum. Updated only when
+    # every headline fetch succeeded, so a flaky API call can't undercount.
+    headline_owners = {"0xNyk", "builderz-labs"}
+    headline = {key: count for key, count in stars.items() if key[0] in headline_owners}
+    counts = [count for count in headline.values() if count is not None]
+    if headline and len(counts) == len(headline):
         total = sum(counts)
         (OUT / "total.svg").write_text(
             render(fmt_count(total), VARIANTS[""], label="OSS stars")
         )
         live = (
             f"<!-- oss-total -->**{fmt_count(total)}+ OSS stars** "
-            f"({total:,} live across every repo I have authored, listed on this page)"
+            f"({total:,} across the 0xNyk and Builderz repositories listed on this page)"
             f"<!-- /oss-total -->"
         )
         updated = TOTAL_MARKER.sub(live, readme)

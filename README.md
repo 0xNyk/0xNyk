@@ -34,7 +34,7 @@ Founder of [Builderz](https://builderz.dev), a development studio for Solana pro
 
 ---
 
-I build the **ops layer for AI agent fleets** - quotas, safety gates, orchestration, control planes - and prove it in daily use: my ventures run on the same agent stack I open-source, down to the live star counts on this page. <!-- oss-total -->**19.2K+ OSS stars** (19,154 live across every repo I have authored, listed on this page)<!-- /oss-total -->.
+I build the **ops layer for AI agent fleets** - quotas, safety gates, orchestration, control planes - and prove it in daily use: my ventures run on the same agent stack I open-source, down to the live star counts on this page. <!-- oss-total -->**19.2K+ OSS stars** (19,152 across the 0xNyk and Builderz repositories listed on this page)<!-- /oss-total -->.
 
 ## Builderz
 
@@ -57,7 +57,6 @@ We work from architecture through launch, and help teams repair systems that are
 | Project | One-liner | Stars |
 |---|---|---|
 | [hermes-buzz](https://github.com/0xNyk/hermes-buzz) | Hermes Agent × Buzz starter kit (buzz-acp + hermes-acp onboarding)| [![stars](assets/badges/0xNyk--hermes-buzz.svg)](https://github.com/0xNyk/hermes-buzz/stargazers) |
-| [llmquota](https://github.com/0xNyk/llmquota) | Terminal roster for LLM CLI quotas - see usage, reset times, and which agent still has headroom | [![stars](assets/badges/0xNyk--llmquota.svg)](https://github.com/0xNyk/llmquota/stargazers) |
 | [agent-security](https://github.com/0xNyk/agent-security) | Safety gates for agent-touched repos - scan leaks, vet code, trip on prompt injection, guard destructive ops | [![stars](assets/badges/0xNyk--agent-security.svg)](https://github.com/0xNyk/agent-security/stargazers) |
 | [silo](https://github.com/0xNyk/silo) | Isolated Claude Code profiles via `CLAUDE_CONFIG_DIR` - no credential vault swap | [![stars](assets/badges/0xNyk--silo.svg)](https://github.com/0xNyk/silo/stargazers) |
 | [unmachined](https://github.com/0xNyk/unmachined) | Anti-AI-slop skill - text + UI that reads written, not generated | [![stars](assets/badges/0xNyk--unmachined.svg)](https://github.com/0xNyk/unmachined/stargazers) |
@@ -95,8 +94,8 @@ Public OSS stays public. [Sponsor maintenance](https://github.com/sponsors/0xNyk
 | 6 | [xint](https://github.com/0xNyk/xint) | X intelligence CLI (TypeScript + Bun) - search, monitor, analyze, engage | [![stars](assets/badges/0xNyk--xint.svg)](https://github.com/0xNyk/xint/stargazers) |
 | 7 | [awesome-agent-cortex](https://github.com/0xNyk/awesome-agent-cortex) | Sovereign agent stack - scripts, on-chain identity, knowledge graphs | [![stars](assets/badges/0xNyk--awesome-agent-cortex.svg)](https://github.com/0xNyk/awesome-agent-cortex/stargazers) |
 | 8 | [builderz-solana-dapp-scaffold](https://github.com/builderz-labs/builderz-solana-dapp-scaffold) | Production-ready Solana dApp starter (Next.js, Tailwind, web3.js) | [![stars](assets/badges/builderz-labs--builderz-solana-dapp-scaffold.svg)](https://github.com/builderz-labs/builderz-solana-dapp-scaffold/stargazers) |
-| 9 | [openclaw-to-hermes](https://github.com/0xNyk/openclaw-to-hermes) | Battle-tested migration from OpenClaw to Hermes Agent | [![stars](assets/badges/0xNyk--openclaw-to-hermes.svg)](https://github.com/0xNyk/openclaw-to-hermes/stargazers) |
-| 10 | [xint-rs](https://github.com/0xNyk/xint-rs) | X intelligence CLI as a single Rust binary - &lt;5ms startup | [![stars](assets/badges/0xNyk--xint-rs.svg)](https://github.com/0xNyk/xint-rs/stargazers) |
+| 9 | [llmquota](https://github.com/0xNyk/llmquota) | Terminal roster for LLM CLI quotas - see usage, reset times, and which agent still has headroom | [![stars](assets/badges/0xNyk--llmquota.svg)](https://github.com/0xNyk/llmquota/stargazers) |
+| 10 | [openclaw-to-hermes](https://github.com/0xNyk/openclaw-to-hermes) | Battle-tested migration from OpenClaw to Hermes Agent | [![stars](assets/badges/0xNyk--openclaw-to-hermes.svg)](https://github.com/0xNyk/openclaw-to-hermes/stargazers) |
 
 <details>
 <summary><b>More open-source repositories</b> - sorted by stars</summary>
@@ -105,6 +104,7 @@ Public OSS stays public. [Sponsor maintenance](https://github.com/sponsors/0xNyk
 
 | Project | What it does | Stars |
 |---|---|---|
+| [xint-rs](https://github.com/0xNyk/xint-rs) | X intelligence CLI as a single Rust binary - &lt;5ms startup | [![stars](assets/badges/0xNyk--xint-rs--gray.svg)](https://github.com/0xNyk/xint-rs/stargazers) |
 | [builderz-xNFT-scaffold-next](https://github.com/builderz-labs/builderz-xNFT-scaffold-next) | Solana xNFT scaffold (Next.js, TypeScript, Tailwind) | [![stars](assets/badges/builderz-labs--builderz-xNFT-scaffold-next--gray.svg)](https://github.com/builderz-labs/builderz-xNFT-scaffold-next/stargazers) |
 | [solana-claude-md](https://github.com/builderz-labs/solana-claude-md) | Open-source CLAUDE.md pack for Solana program work | [![stars](assets/badges/builderz-labs--solana-claude-md--gray.svg)](https://github.com/builderz-labs/solana-claude-md/stargazers) |
 | [hermes-cf-bypass](https://github.com/0xNyk/hermes-cf-bypass) | Cloudflare TLS fingerprint bypass for Hermes on datacenter VPS | [![stars](assets/badges/0xNyk--hermes-cf-bypass--gray.svg)](https://github.com/0xNyk/hermes-cf-bypass/stargazers) |
@@ -123,7 +123,9 @@ Public OSS stays public. [Sponsor maintenance](https://github.com/sponsors/0xNyk
 
 | Project | What it does | Stars |
 |---|---|---|
+| [solbench](https://github.com/rpc-edge/solbench) | Provider-neutral Solana RPC and gRPC latency benchmark | [![stars](assets/badges/rpc-edge--solbench.svg)](https://github.com/rpc-edge/solbench/stargazers) |
 | [rpcedge-toolkit](https://github.com/rpc-edge/rpcedge-toolkit) | TypeScript SDK, CLI, and MCP server for rpc edge / Solana trading infra | [![stars](assets/badges/rpc-edge--rpcedge-toolkit.svg)](https://github.com/rpc-edge/rpcedge-toolkit/stargazers) |
+| [solana-infra-mcp](https://github.com/rpc-edge/solana-infra-mcp) | MCP server for Solana RPC health, fees, leaders, and chain state | [![stars](assets/badges/rpc-edge--solana-infra-mcp.svg)](https://github.com/rpc-edge/solana-infra-mcp/stargazers) |
 | [rpcedge-copy-ref](https://github.com/rpc-edge/rpcedge-copy-ref) | Minimal paper copy-watch reference for rpc edge (doctor → poll → paper log) | [![stars](assets/badges/rpc-edge--rpcedge-copy-ref.svg)](https://github.com/rpc-edge/rpcedge-copy-ref/stargazers) |
 | [rpcedge-dlmm-ref](https://github.com/rpc-edge/rpcedge-dlmm-ref) | Paper Meteora DLMM pool-watch reference for rpc edge (not financial advice) | [![stars](assets/badges/rpc-edge--rpcedge-dlmm-ref.svg)](https://github.com/rpc-edge/rpcedge-dlmm-ref/stargazers) |
 
