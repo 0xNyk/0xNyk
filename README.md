@@ -80,7 +80,6 @@ and the handoff, not a dependency on me.
 
 Public OSS stays public. [Sponsor maintenance](https://github.com/sponsors/0xNyk).
 
-
 ## Selected open-source work
 
 **Top 10 by stars.** Live badges. Profile: [github.com/0xNyk](https://github.com/0xNyk).
@@ -118,17 +117,6 @@ Public OSS stays public. [Sponsor maintenance](https://github.com/sponsors/0xNyk
 
 [rpc edge](https://rpcedge.com): Solana infrastructure with dedicated RPC, Yellowstone gRPC, shred streams, and transaction sending. [Docs](https://docs.rpcedge.com) · [@rpcedge](https://x.com/rpcedge).
 
-<details>
-<summary>rpc edge open-source tooling</summary>
-
-| Project | What it does | Stars |
-|---|---|---|
-| [rpcedge-toolkit](https://github.com/rpc-edge/rpcedge-toolkit) | TypeScript SDK, CLI, and MCP server for rpc edge / Solana trading infra | [![stars](assets/badges/rpc-edge--rpcedge-toolkit.svg)](https://github.com/rpc-edge/rpcedge-toolkit/stargazers) |
-| [rpcedge-copy-ref](https://github.com/rpc-edge/rpcedge-copy-ref) | Minimal paper copy-watch reference for rpc edge (doctor → poll → paper log) | [![stars](assets/badges/rpc-edge--rpcedge-copy-ref.svg)](https://github.com/rpc-edge/rpcedge-copy-ref/stargazers) |
-| [rpcedge-dlmm-ref](https://github.com/rpc-edge/rpcedge-dlmm-ref) | Paper Meteora DLMM pool-watch reference for rpc edge (not financial advice) | [![stars](assets/badges/rpc-edge--rpcedge-dlmm-ref.svg)](https://github.com/rpc-edge/rpcedge-dlmm-ref/stargazers) |
-
-</details>
-
 ## What I believe
 
 - Infrastructure wins on **latency, reliability, and sharp defaults**.
@@ -140,7 +128,6 @@ Public OSS stays public. [Sponsor maintenance](https://github.com/sponsors/0xNyk
 <p align="center">
   <img src="assets/stack.png" alt="Build surface: Solana infra, AI agent ops, Dev tools" width="900" />
 </p>
-
 
 ## Connect
 
