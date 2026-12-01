@@ -69,15 +69,11 @@ def build() -> str:
         f'viewBox="0 0 {W} {H}" role="img" aria-label="Build surface: Solana '
         f'infrastructure, agent operating systems, developer tools">',
         f'<rect width="{W}" height="{H}" fill="{INK}"/>',
-        # Header: the claim, then the aggregate that backs it.
+        # Header. The live star total stays in the README badge, not in this graphic.
         f'<text x="{pad}" y="56" fill="{DIM}" font-family="{mono}" font-size="13" '
         f'letter-spacing="3.4">BUILD SURFACE</text>',
         f'<text x="{pad}" y="90" fill="{STAR}" font-family="{sans}" font-size="25" '
         f'font-weight="700" letter-spacing="-0.4">Three layers, one operator.</text>',
-        f'<text x="{W - pad}" y="90" text-anchor="end" fill="{STAR}" '
-        f'font-family="{mono}" font-size="25" font-weight="700">16K+</text>',
-        f'<text x="{W - pad}" y="56" text-anchor="end" fill="{DIM}" '
-        f'font-family="{mono}" font-size="13" letter-spacing="2.2">OSS STARS</text>',
     ]
 
     for i, lane in enumerate(LANES):

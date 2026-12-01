@@ -11,13 +11,19 @@ on:
       - .github/scripts/gen_badges.py
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: star-badges
+  cancel-in-progress: false
 
 jobs:
   badges:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Render badges
         run: python3 .github/scripts/gen_badges.py
         env:
