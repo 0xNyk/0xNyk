@@ -113,10 +113,6 @@ Public OSS stays public. [Sponsor maintenance](https://github.com/sponsors/0xNyk
 
 </details>
 
-## Other ventures
-
-[rpc edge](https://rpcedge.com): Solana infrastructure with dedicated RPC, Yellowstone gRPC, shred streams, and transaction sending. [Docs](https://docs.rpcedge.com) · [@rpcedge](https://x.com/rpcedge).
-
 ## What I believe
 
 - Infrastructure wins on **latency, reliability, and sharp defaults**.
