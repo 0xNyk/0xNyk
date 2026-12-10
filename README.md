@@ -34,7 +34,7 @@ Founder of [Builderz](https://builderz.dev), a development studio for Solana pro
 
 ---
 
-I build the **ops layer for AI agent fleets** - quotas, safety gates, orchestration, control planes - and prove it in daily use: my ventures run on the same agent stack I open-source, down to the live star counts on this page. <!-- oss-total -->**19.3K+ OSS stars** (19,280 across the 0xNyk and Builderz repositories listed on this page)<!-- /oss-total -->.
+I build the **ops layer for AI agent fleets** - quotas, safety gates, orchestration, control planes - and prove it in daily use: my ventures run on the same agent stack I open-source, down to the live star counts on this page. <!-- oss-total -->**19.3K+ OSS stars** (19,284 across the 0xNyk and Builderz repositories listed on this page)<!-- /oss-total -->.
 
 ## Builderz
 
