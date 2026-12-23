@@ -21,7 +21,7 @@ Agent operating systems, Solana infrastructure, open source.
 
 ---
 
-I build the **ops layer for AI agent fleets** and latency-sensitive **Solana infrastructure**, and run [Builderz](https://builderz.dev) ([builderz-labs](https://github.com/builderz-labs)). <!-- oss-total -->**19.5K+ OSS stars** (19,457 across the 0xNyk and Builderz repositories listed on this page)<!-- /oss-total -->.
+I build the **ops layer for AI agent fleets** and latency-sensitive **Solana infrastructure**, and run [Builderz](https://builderz.dev) ([builderz-labs](https://github.com/builderz-labs)). <!-- oss-total -->**19.5K+ OSS stars** (19,465 across the 0xNyk and Builderz repositories listed on this page)<!-- /oss-total -->.
 
 ## Open source
 
