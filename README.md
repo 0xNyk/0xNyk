@@ -4,7 +4,7 @@ Previously co-founded [Builderz](https://github.com/builderz-labs). Member of Su
 
 ### Current focus
 
-- **[solana-pq-readiness](https://github.com/0xNyk/solana-pq-readiness)** ([solpq.xyz](https://solpq.xyz)): Solana post-quantum readiness index with 116 audited repositories, an 85,352-tx mainnet 12 kB replay corpus, live Edgenet TxV2 boundary probes, SDK/wallet runtime tests, and Lean 4 formal verification.
+- **[solana-pq-readiness](https://github.com/0xNyk/solana-pq-readiness)** ([solpq.xyz](https://solpq.xyz)): Post-quantum readiness index for Solana: source checks and V2 transaction tests for validators, wallets, SDKs and programs, plus a sourced upgrade roadmap
 - **[agent-security](https://github.com/0xNyk/agent-security)**: Transaction-signing guardrails and static security gates for Solana and EVM repositories.
 
 ### Other open source
